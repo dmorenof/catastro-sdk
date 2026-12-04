@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CatastroSDK\DTOs\MunicipiosResponse\ConsultaMunicipieroResult\Municipiero\MuniItem;
 
-final class LoineDTO extends \Dmorenof\SdkRuntime\DTO
+final class LoineDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $cm;
     public string $cp;

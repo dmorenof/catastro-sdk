@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CatastroSDK\GetParams;
 
-final class ConsultaRCCOORDistancia extends \Dmorenof\SdkRuntime\DTO
+final class ConsultaRCCOORDistancia extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'CoorX',

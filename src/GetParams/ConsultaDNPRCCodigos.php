@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CatastroSDK\GetParams;
 
-final class ConsultaDNPRCCodigos extends \Dmorenof\SdkRuntime\DTO
+final class ConsultaDNPRCCodigos extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

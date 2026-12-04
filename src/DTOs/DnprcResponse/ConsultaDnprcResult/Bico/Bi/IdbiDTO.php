@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CatastroSDK\DTOs\DnprcResponse\ConsultaDnprcResult\Bico\Bi;
 
-final class IdbiDTO extends \Dmorenof\SdkRuntime\DTO
+final class IdbiDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $cn;
     public \CatastroSDK\DTOs\DnprcResponse\ConsultaDnprcResult\Bico\Bi\Idbi\RcDTO $rc;
