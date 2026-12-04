@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CatastroSDK\DTOs;
 
-final class Control extends \Dmorenof\SdkRuntime\DTO
+final class Control extends \SDKGenerator\Runtime\DTO
 {
     public int $cucons;
     public int $cudnp;

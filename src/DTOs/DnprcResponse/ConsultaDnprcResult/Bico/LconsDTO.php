@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CatastroSDK\DTOs\DnprcResponse\ConsultaDnprcResult\Bico;
 
-final class LconsDTO extends \Dmorenof\SdkRuntime\DTO
+final class LconsDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $lcd;
 

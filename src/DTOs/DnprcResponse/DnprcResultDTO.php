@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CatastroSDK\DTOs\DnprcResponse;
 
-final class DnprcResultDTO extends \Dmorenof\SdkRuntime\DTO
+final class DnprcResultDTO extends \SDKGenerator\Runtime\DTO
 {
     public \CatastroSDK\DTOs\DnprcResponse\ConsultaDnprcResult\BicoDTO $bico;
     public \CatastroSDK\DTOs\Control $control;
@@ -14,7 +14,7 @@ final class DnprcResultDTO extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'control' => $value instanceof \stdClass ? $this->control = new \CatastroSDK\DTOs\Control($value) : parent::assignMember($name, $value),
-            'lerr' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->lerr = new \CatastroSDK\Collections\DnprcResponse\ConsultaDnprcResult\LerrCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \CatastroSDK\DTOs\Error::class)) : parent::assignMember($name, $value),
+            'lerr' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->lerr = new \CatastroSDK\Collections\DnprcResponse\ConsultaDnprcResult\LerrCollection(\SDKGenerator\Runtime\Hydrator::models($value, \CatastroSDK\DTOs\Error::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

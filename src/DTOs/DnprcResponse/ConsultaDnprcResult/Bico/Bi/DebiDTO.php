@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace CatastroSDK\DTOs\DnprcResponse\ConsultaDnprcResult\Bico\Bi;
 
-final class DebiDTO extends \Dmorenof\SdkRuntime\DTO
+final class DebiDTO extends \SDKGenerator\Runtime\DTO
 {
     public string $ant;
     public string $cpt;
